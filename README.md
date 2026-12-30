@@ -22,4 +22,4 @@ The plan is to ship one portable Windows x64 executable that changes the frame a
 
 ---
 
-**[BloodCross](https://github.com/Fiudeus/BloodCross)** · The companion project for a customizable crosshair at the center of your screen.
+**[CrossBlood](https://github.com/Fiudeus/CrossBlood)** · The companion project for a customizable crosshair at the center of your screen.
